@@ -1,0 +1,23 @@
+{
+ "F": {
+  "Granite": [
+   "granite-3.3-8b-instruct",
+   5
+  ],
+  "Qwen": [
+   "Qwen3-1.7B",
+   7
+  ]
+ },
+ "G": [],
+ "E": [
+  "Qwen3-8B",
+  "Llama-3.1-8B-Instruct",
+  "Falcon3-7B-Instruct",
+  "granite-3.3-8b-instruct"
+ ],
+ "M_CAL_SHA": {
+  "Qwen3-8B": "f2c21f8e8d62ea86855085593744626cf459e840a7ea193c7ca5f509a9b11f06",
+  "Falcon3-7B-Instruct": "490a7c652749c40938b7f78816a9487f80e33d498b3df28a458dceb50c86d2ca"
+ }
+}

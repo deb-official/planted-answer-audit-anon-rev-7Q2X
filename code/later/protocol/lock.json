@@ -1,0 +1,19 @@
+{
+ "locked": "2026-12-10T23:47:44+00:00",
+ "code": "[withheld]",
+ "files": {
+  "protocol/PROTOCOL.md": "1a39a81873776c657562f6be976210f854793355617700e69fadf3d49e5c8357",
+  "protocol/runs.tsv": "600cc2180110f6e67401401192c7241623c4ae9e1387acc5c7317066623ca9de",
+  "src/pkg/audit.py": "8fd012f571f1c28e47ee2a4056cf0bfb570a80acac42553ed3cff1fca8c3f089",
+  "src/pkg/births.csv": "7c443ccaa5eff1a5e4db58af5764d01a00e1da7ca3445d784548453f0e012e3f",
+  "src/pkg/grpo.py": "eed6db82ef2f0d12a75d15acdbe678a4afa43b9fd4f0bace98295bf81306349e",
+  "src/pkg/induction.py": "eb1179bbe22af38132862ad40c1500c9ba0e7bfbfe4f64943116cf4f8b959632",
+  "src/pkg/lm.py": "319a9e199a9ddf30fdcc22eb4e9105455887a1f5173a3cd55a04a6ca37b09172",
+  "src/pkg/models.py": "2f8b2f9080af7f2bf30826fa75b663c21dc1e12761d6c0a887ee94dfd704b1c9",
+  "src/pkg/problems.py": "8efae9465708e2b87423af24064e4da712cbb28955905af7afb9fac616781c89",
+  "src/pkg/train.py": "13c23d0eb37e3f4365d42f4a41b5fc540aba3b00a5ba3f4bd072a79a6db639ef",
+  "src/pkg/count.py": "0394be3f8e7c96a2b5d9aadc00eb84bdc757b27901faae7b25d90863f178410a",
+  "src/pkg/results.py": "67410fcc0def9e78fc6e807f18be2628e8d3de2efc67911b00ff0a63a71348b9",
+  "src/pkg/rules.py": "4bf0d5974919ddc5743b4839e2a501739ed69ced22a1d9626e4091c3543d39cb"
+ }
+}

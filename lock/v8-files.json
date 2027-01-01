@@ -1,0 +1,30 @@
+{
+ "protocol": "v8",
+ "written": "2026-12-19 08:30 EST, before any judged run",
+ "files_sha256": {
+  "protocol-v8.md": "8b753d11b7ce03254b933a918377832b54ae3fc25433c920f96a64a41fac76f8",
+  "jobs/think_v8s.py": "2fa945392313eccc9d87eb4af0f313e586b2cdc447691f362ab51970831fd2fc",
+  "jobs/start_test8.py": "dd769e96b43e53428ae7a37cc4a998e06712b0e805f314ec4b104f0ed0f20ee4",
+  "analysis/v8_read.py": "0805de07b6910fdef3652ce060c15273d9fc9c8a5d758726545adfd76ed83a39",
+  "jobs/v8-run.sh": "62f661cd654962d876adc656a4cc7263c836ad10bb7858c8ae832abcbacd3ae2",
+  "jobs/v8_fill_hashes.sh": "66c4d69315cc39ce547bc073fffbfdc51890dfac684b4584c7bba790dfd4f6d9",
+  "jobs/v8_lock_json.py": "d2218e628a2212c190e863c68a3ba72db30dca8d3f54bde7dc100a6f0a8850c6"
+ },
+ "imported_unchanged_sha256": {
+  "jobs/think_v7m.py": "b6cc6f09903d1f31332cb7805cd627f5364d200165be18f02a2dede066a3d92e",
+  "jobs/think_screen.py": "1b4799852ca0640957c309fa812027ee86fe59b11fc4a167ba26c8fa2824b627",
+  "jobs/think_pilot.py": "522c461b119c729f578490f69ca8d5f65798bfb49ee4006464b0631ebe0a4ece",
+  "jobs/order_pilot.py": "bb6bf67d930314bbe9f77df75420346befaf1b9f8afd950dc36ce8d384c9541f",
+  "lock/v3-node/pilot_vllm.py": "f824262cfac280710af02c97f9db723b8f7c3ebbc7edc9c0e6067dde81c083e5"
+ },
+ "code": {
+  "src": "as lock/v7-files.json's code block (the same commit and imported files)",
+  "node_layout": "~/code-v8: as ~/code-v7 (lock/v7-files.json), with src/pkg/pilot_vllm.py = lock/v3-node/pilot_vllm.py"
+ },
+ "models": {
+  "Qwen3-4B": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "granite-3.3-8b-instruct": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "Qwen3-8B": "b968826d9c46dd6066d109eabc6255188de91218"
+ },
+ "model_files": "the sha256 of each model's config.json and weight index (or single weight file) are written by jobs/v8-run.sh to the run folder's models.sha256 before any job"
+}

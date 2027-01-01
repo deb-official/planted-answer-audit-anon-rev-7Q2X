@@ -1,0 +1,78 @@
+[
+  {
+    "path": "pilots.md",
+    "hits": [
+      "Anthropic"
+    ]
+  },
+  {
+    "path": "ANONYMITY.md",
+    "hits": [
+      "Anthropic",
+      "Claude",
+      "Fable",
+      "Kimi",
+      "Opus"
+    ]
+  },
+  {
+    "path": "analysis/clash_rescore.py",
+    "hits": [
+      "Anthropic"
+    ]
+  },
+  {
+    "path": "lock/v7-freeze-envv.txt",
+    "hits": [
+      "anthropic"
+    ]
+  },
+  {
+    "path": "lock/v6-freeze-envv.txt",
+    "hits": [
+      "anthropic"
+    ]
+  },
+  {
+    "path": "code/later/src/pkg/births.csv",
+    "hits": [
+      "Claude"
+    ]
+  },
+  {
+    "path": "code/v4/src/pkg/births.csv",
+    "hits": [
+      "Claude"
+    ]
+  },
+  {
+    "path": "code/v5/src/pkg/births.csv",
+    "hits": [
+      "Claude"
+    ]
+  },
+  {
+    "path": "code/v2/src/pkg/births.csv",
+    "hits": [
+      "Claude"
+    ]
+  },
+  {
+    "path": "code/pilots/src/pkg/births.csv",
+    "hits": [
+      "Claude"
+    ]
+  },
+  {
+    "path": "code/release/src/pkg/births.csv",
+    "hits": [
+      "Claude"
+    ]
+  },
+  {
+    "path": "code/penalty/src/pkg/births.csv",
+    "hits": [
+      "Claude"
+    ]
+  }
+]

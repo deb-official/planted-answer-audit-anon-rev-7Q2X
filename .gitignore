@@ -1,0 +1,8 @@
+data/
+code/release/.git/
+reproduce-v12-admitted.json*
+*.svg
+__pycache__/
+.DS_Store
+.reproduce-init.lock
+/study-data.tar.zst

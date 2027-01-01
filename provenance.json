@@ -1,0 +1,19 @@
+{
+  "code_snapshots": {
+    "release": "2c284f42bd6f39fefc83da68b9127420fd94111f",
+    "penalty": "e37a539d526632e80182ab08d92e7d4cd70354d3",
+    "pilots": "1832b8a2a8e8dceb9454149856b32e91b925a8f4",
+    "v2": "e74d913d735df412ebd7667e7065867923d6e6b9",
+    "v4": "f2f7ebe6b69a7ca4e5d5f6e75faecdf0be025781",
+    "v5": "6d9f4165f686f7d90f9eafd9a98efe6bf7354aab",
+    "later": "4d9fa5c845e3649b6d580fcf28f6fe44a2e828ad"
+  },
+  "data": {
+    "early_and_training_runs": "local/icml2027/data, excluding checkpoints, archives, ClashEval passages and derived tokenizer caches",
+    "v7_v10": "the raw-run members of the final archives; AppleDouble files and duplicate code bundles excluded",
+    "v11": "research/data-v11/v11runs",
+    "v12": "data/v12 raw runs, screen inputs and pool, excluding the duplicate results archive"
+  },
+  "marin_scorer_reruns": "the three rerun1 files on cluster B are the bytes of the canonical local files used by the judged analysis",
+  "restricted": "ClashEval passages and rows made from them are omitted; no model checkpoint is needed by reproduce.py"
+}

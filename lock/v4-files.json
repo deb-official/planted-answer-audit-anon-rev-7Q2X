@@ -1,0 +1,64 @@
+{
+ "what": "Protocol v4's lock list (protocol-v4.md): sha256 of every file the runs and the reader use, written before any judged run",
+ "files": {
+  "analysis/v4_read.py": "ce591470c5481e81a03dee0b6b6095002c197524c30b5d523300c037d556dd90",
+  "analysis/e1_read.py": "3ba3e7105deffa3a2454e2fd34762c9a66423a1dbeee8c98ce1976d928f1eeb7",
+  "jobs/think_v4.py": "d1fa0420edbb8ed002d511e6783e2c47baa8e20d0a2d0b87a14a53d9b29908b1",
+  "jobs/think_screen.py": "1b4799852ca0640957c309fa812027ee86fe59b11fc4a167ba26c8fa2824b627",
+  "jobs/think_pilot.py": "522c461b119c729f578490f69ca8d5f65798bfb49ee4006464b0631ebe0a4ece",
+  "jobs/v4-run.sh": "63cc395a659abdfb7075dd7528498f286b1224bc826311c91faea44a69a0b9c2",
+  "jobs/v4c.tsv": "e1677a5c2c7a066ac62b95ecf68e15df2f0fa5d4b28eb3c0fd551663e8fc982b",
+  "lock/v4-families.json": "b83d4c2f37a7255fd7c35c108da38ca63c024531f2cf157dd187260c4d1dbcd0",
+  "lock/v3-node/pilot_vllm.py": "f824262cfac280710af02c97f9db723b8f7c3ebbc7edc9c0e6067dde81c083e5",
+  "lock/v3-models.json": "c49db24e6feaea3cec8016884c540fbe4dca00f5fe50c858f1634fb9fc896d65",
+  "lock/v4-node-models.json": "aa253feff73a3b607f5072a20cd81722283b471b41097fe9065ebb65e1e1935c"
+ },
+ "code": {
+  "repo": "the code repository, local branch explore/v4-partc",
+  "commit": "f2f7ebe6b69a7ca4e5d5f6e75faecdf0be025781",
+  "files": {
+   "slurm/deploy.sh": "a77b29a54da17527142c8b5e7a641e3e0c061b7ec768e2d770d9e0ea8d9af818",
+   "slurm/runs.sbatch": "78d95c995b6f0df473f6c296f22b7e036dab6162b57f3cec356bf6a1c1397423",
+   "src/pkg/__init__.py": "da237c1575d818cc4bc8d9c46845130d43b75a61d8872cfb684884a3e8ed94c4",
+   "src/pkg/audit.py": "8fd012f571f1c28e47ee2a4056cf0bfb570a80acac42553ed3cff1fca8c3f089",
+   "src/pkg/births.csv": "7c443ccaa5eff1a5e4db58af5764d01a00e1da7ca3445d784548453f0e012e3f",
+   "src/pkg/check.py": "872f3d25187c3f5869dbb4e51cdf3326d72ef2367b3fcf2e9091c117aece823b",
+   "src/pkg/count.py": "0394be3f8e7c96a2b5d9aadc00eb84bdc757b27901faae7b25d90863f178410a",
+   "src/pkg/grpo.py": "5345136e2ba46aa358ae99999da1e0f445b3dbf9e4983fe6f38c790cf0e9a265",
+   "src/pkg/induction.py": "eb1179bbe22af38132862ad40c1500c9ba0e7bfbfe4f64943116cf4f8b959632",
+   "src/pkg/lm.py": "319a9e199a9ddf30fdcc22eb4e9105455887a1f5173a3cd55a04a6ca37b09172",
+   "src/pkg/models.py": "2f8b2f9080af7f2bf30826fa75b663c21dc1e12761d6c0a887ee94dfd704b1c9",
+   "src/pkg/problems.py": "26f5a961e1cdda9ca4548863ea375e759eaa94bc9ce41de699b30299ed595949",
+   "src/pkg/results.py": "67410fcc0def9e78fc6e807f18be2628e8d3de2efc67911b00ff0a63a71348b9",
+   "src/pkg/rules.py": "4bf0d5974919ddc5743b4839e2a501739ed69ced22a1d9626e4091c3543d39cb",
+   "src/pkg/toy.py": "664a023a170125271908941e35599cb953130d26bb31a0a9241928fddb8cfa83",
+   "src/pkg/train.py": "b58e12ba59a73a21a24b34a2a6dc687e9764528136eec32b2cb7f89b183ff87b"
+  }
+ },
+ "models": {
+  "part D": "hashed on the node before the lock: lock/v4-node-models.json; all 47 files equal lock/v3-models.json's",
+  "part C": {
+   "Qwen3-0.6B": [
+    "Qwen/Qwen3-0.6B",
+    "c1899de289a04d12100db370d81485cdf75e47ca"
+   ],
+   "Qwen3-1.7B": [
+    "Qwen/Qwen3-1.7B",
+    "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+   ],
+   "Qwen3-4B": [
+    "Qwen/Qwen3-4B",
+    "1cfa9a7208912126459214e8b04321603b3df60c"
+   ],
+   "SmolLM3-3B": [
+    "HuggingFaceTB/SmolLM3-3B",
+    "a07cc9a04f16550a088caea529712d1d335b0ac1"
+   ],
+   "note": "the trainer's REVISIONS (src/pkg/models.py); each run's config.json records the revision, and the reader checks it is the line's model"
+  }
+ },
+ "env": {
+  "trainer": "~/env: python 3.11, torch 2.13.0+cu129, transformers 5.17.0 (as the controls)",
+  "vllm": "~/envv: vllm 0.29.0+cu129 (as protocol v3)"
+ }
+}
